@@ -17,10 +17,10 @@
     "@hope/db": "workspace:*",
     "@hope/shared": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^6.0.3"
   }
 }
