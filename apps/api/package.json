@@ -27,7 +27,7 @@
     "@hope/core": "workspace:*",
     "@hope/db": "workspace:*",
     "@hope/shared": "workspace:*",
-    "@scalar/hono-api-reference": "^0.12.26",
+    "@scalar/hono-api-reference": "^0.12.29",
     "@standard-community/standard-json": "^0.4.1",
     "@standard-community/standard-openapi": "^0.2.12",
     "@types/json-schema": "^7.0.15",
