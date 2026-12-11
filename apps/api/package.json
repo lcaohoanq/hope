@@ -21,17 +21,17 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1185.0",
-    "@clerk/backend": "^3.36.0",
+    "@clerk/backend": "^3.36.2",
     "@hono/node-server": "^2.1.11",
     "@hono/standard-validator": "^0.4.1",
     "@hope/core": "workspace:*",
     "@hope/db": "workspace:*",
     "@hope/shared": "workspace:*",
-    "@scalar/hono-api-reference": "^0.12.26",
+    "@scalar/hono-api-reference": "^0.12.30",
     "@standard-community/standard-json": "^0.4.1",
     "@standard-community/standard-openapi": "^0.2.12",
     "@types/json-schema": "^7.0.15",
-    "hono": "^4.13.23",
+    "hono": "^4.13.24",
     "hono-openapi": "^1.6.0",
     "openapi-types": "^12.1.3",
     "sharp": "^0.35.6",
@@ -42,6 +42,6 @@
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.171.1"
   }
 }

@@ -17,10 +17,10 @@
   "dependencies": {
     "@hope/shared": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "postgres": "^3.4.9"
+    "postgres": "^3.4.10"
   },
   "devDependencies": {
-    "@next/env": "16.5.0",
+    "@next/env": "16.5.1",
     "@types/node": "^26.6.11",
     "drizzle-kit": "^0.31.11",
     "typescript": "^6.0.3"
