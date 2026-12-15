@@ -27,7 +27,7 @@
     "@hope/core": "workspace:*",
     "@hope/db": "workspace:*",
     "@hope/shared": "workspace:*",
-    "@scalar/hono-api-reference": "^0.12.30",
+    "@scalar/hono-api-reference": "^0.12.31",
     "@standard-community/standard-json": "^0.4.1",
     "@standard-community/standard-openapi": "^0.2.12",
     "@types/json-schema": "^7.0.15",
@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261203.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "wrangler": "^4.171.1"
