@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@hope/api": "workspace:*",
-    "@types/react": "~19.3.3",
+    "@types/react": "~19.3.4",
     "babel-preset-expo": "^57.0.17",
     "typescript": "~6.0.3"
   }
