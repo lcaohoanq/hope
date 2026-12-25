@@ -16,7 +16,7 @@
     "@clerk/clerk-expo": "^2.20.0",
     "@hope/api-client": "workspace:*",
     "@hope/shared": "workspace:*",
-    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-async-storage/async-storage": "2.2.1",
     "expo": "~57.0.34",
     "expo-auth-session": "~57.0.17",
     "expo-constants": "~57.0.25",
@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@hope/api": "workspace:*",
-    "@types/react": "~19.3.3",
+    "@types/react": "~19.3.4",
     "babel-preset-expo": "^57.0.17",
     "typescript": "~6.0.3"
   }
