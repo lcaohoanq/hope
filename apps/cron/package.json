@@ -17,7 +17,7 @@
     "@react-email/render": "^2.3.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "resend": "^6.50.1"
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@next/env": "16.5.3",
