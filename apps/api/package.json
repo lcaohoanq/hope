@@ -20,7 +20,7 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1197.0",
+    "@aws-sdk/client-s3": "^3.1198.0",
     "@clerk/backend": "^3.41.0",
     "@hono/node-server": "^2.2.0",
     "@hono/standard-validator": "^0.4.3",
@@ -38,7 +38,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261223.1",
+    "@cloudflare/workers-types": "^5.20261225.1",
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
